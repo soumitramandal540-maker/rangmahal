@@ -1,12 +1,5 @@
 /* ============================================================
-   const PRODUCTS = [{
-  title: "Lady Viscose Rayon Kurti Palazzo set",
-  category: "dress",
-  image: "",
-  price: "₹472",
-  link: "https://fktr.in/Y5SsasD",
-  isNew: true
-},OTUN PRODUCT ADD KORAR JONNO – ETA EDIT KORUN
+   const PRODUCTS = [{,OTUN PRODUCT ADD KORAR JONNO – ETA EDIT KORUN
    Notun product SOBAR UPORE (const PRODUCTS = [ er thik niche) boshan.
    Protita product-er format:
 
@@ -46,5 +39,14 @@ const PRODUCTS = [
     price: "₹699",
     link: "#",
     isNew: true
-  }
+  },
+   {
+  title: "Lady Viscose Rayon Kurti Palazzo set",
+  category: "dress",
+  image: "",
+  price: "₹472",
+  link: "https://fktr.in/Y5SsasD",
+  isNew: true
+   },
+
 ];
