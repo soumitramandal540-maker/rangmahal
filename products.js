@@ -17,7 +17,7 @@ const PRODUCTS = [
     link: "https://fktr.in/DUiPyog",
     isNew: true
 } 
-];
+]
   [
   {
     title: " Hand work design on white kurta pant dupatta set",
