@@ -14,5 +14,13 @@ const PRODUCTS = [
     price: "₹912",
     link: "https://fktr.in/DUiPyog",
     isNew: true
-}
+} 
+  {
+    title: " Hand work design on white kurta pant dupatta set",
+    category: "dress",
+    image: "",
+    price: "₹1130",
+    link: "https://fktr.in/6kor9Fm",
+    isNew: true
+  }
 ];
