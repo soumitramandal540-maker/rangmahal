@@ -6,7 +6,9 @@ const PRODUCTS = [
     price: "₹472",
     link: "https://fktr.in/Y5SsasD",
     isNew: true
-  } 
+ } 
+  ]
+[
   {
     title: "red on white Rayan kurta pant dupatta set",
     category: "dress",
@@ -14,7 +16,8 @@ const PRODUCTS = [
     price: "₹912",
     link: "https://fktr.in/DUiPyog",
     isNew: true
-} 
+} ]
+[
   {
     title: " Hand work design on white kurta pant dupatta set",
     category: "dress",
