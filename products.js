@@ -7,7 +7,7 @@ const PRODUCTS = [
     link: "https://fktr.in/Y5SsasD",
     isNew: true
  } 
-  ];
+  ]
 [
   {
     title: "red on white Rayan kurta pant dupatta set",
