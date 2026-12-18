@@ -6,10 +6,9 @@ const PRODUCTS = [
     price: "₹472",
     link: "https://fktr.in/Y5SsasD",
     isNew: true
- } 
-  ];
-const PRODUCTS = [
-  {
+  }]
+[{
+ 
     title: "red on white Rayan kurta pant dupatta set",
     category: "dress",
     image: "",
