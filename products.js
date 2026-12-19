@@ -32,5 +32,13 @@ const PRODUCTS = [
     price: "₹241",
     link: "https://fktr.in/gxoTtna",
     isNew: true
-    }
+    },
+  {
+    title: "Royal Black & Gold Elephant",
+    category: "home",
+    image: "royalblackgoldelephant.jpg",
+    price: "₹466",
+    link: "https://fktr.in/5pqC7I8",
+    isNew: true
+  }
 ];
