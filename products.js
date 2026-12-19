@@ -11,7 +11,7 @@ const PRODUCTS = [
  
     title: "red on white Rayan kurta pant dupatta set",
     category: "dress",
-    image: "",
+    image: "redonwhiterayankurtapantdupattaset.jpg",
     price: "₹912",
     link: "https://fktr.in/DUiPyog",
     isNew: true
@@ -20,7 +20,7 @@ const PRODUCTS = [
   {
     title: " Hand work design on white kurta pant dupatta set",
     category: "dress",
-    image: "",
+    image: "whitekurta.jpg",
     price: "₹1130",
     link: "https://fktr.in/6kor9Fm",
     isNew: true
@@ -28,7 +28,7 @@ const PRODUCTS = [
     {
     title: "Sky Blue Print Pure Cotton Kurta ",
     category: "dress",
-    image: "",
+    image: "skyblueprintpurecottonkurta.jpg",
     price: "₹241",
     link: "https://fktr.in/gxoTtna",
     isNew: true
