@@ -24,5 +24,13 @@ const PRODUCTS = [
     price: "₹1130",
     link: "https://fktr.in/6kor9Fm",
     isNew: true
-  }
+  },
+    {
+    title: "Sky Blue Print Pure Cotton Kurta ",
+    category: "dress",
+    image: "",
+    price: "₹241",
+    link: "https://fktr.in/gxoTtna",
+    isNew: true
+    }
 ];
